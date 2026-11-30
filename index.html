@@ -1665,7 +1665,7 @@ return mountHero; })()
   // === INNOVATIONS DATA START ===
   // Інновації в оборонному секторі (світ). stage: dev — розробка, test — випробування, prod — серійне виробництво / замовлено, service — на озброєнні.
   // upd — дата останньої новини про проєкт (для блоку «Нове цього тижня»). Лише публічна інформація, з посиланнями на джерела.
-  var INNOV_AS_OF = { date: '2026-11-28', label: '28 листопада 2026' };
+  var INNOV_AS_OF = { date: '2026-11-30', label: '30 листопада 2026' };
   var INNOVATIONS = [
     { id: 'steelfin', name: 'Steelfin', maker: 'Anduril Industries', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-10-12', q: 'Steelfin',
       img: 'https://www.twz.com/wp-content/uploads/2026/10/Steelfin-anduril.jpg?quality=85',
@@ -4246,7 +4246,43 @@ return mountHero; })()
       blurb_en: 'A German standardised warhead and safety-and-arming module for loitering munitions and drones from various manufacturers. The warhead is derived from the RGW90 grenade launcher, and the electronic safety and arming device comes from Artron. In November 2026 tests with the Bundeswehr’s WTD 91 centre on an LMS Basic drone confirmed the interoperability of the components; integration onto platforms from several German manufacturers is under way.',
       specs: [['Бойова частина', 'на основі RGW90'], ['Випробування', 'WTD 91, дрон LMS Basic'], ['Мета', 'європейський стандарт озброєння дронів']],
       specs_en: [['Warhead', 'derived from RGW90'], ['Testing', 'WTD 91, LMS Basic drone'], ['Aim', 'European standard for drone weapons']],
-      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/versatile-drones-germany-modular-lethality-kit-mlk/']] }
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/versatile-drones-germany-modular-lethality-kit-mlk/']] },
+    { id: 'ng-e130j', name: 'E-130J Phoenix II', maker: 'Northrop Grumman', country: 'США', type: 'air', stage: 'dev', upd: '2026-11-30', q: 'E-130J',
+      img: 'https://aviationnews.eu/wp-content/uploads/2026/11/US_E-130J_Phoenix_II_Northrop_Grumman_artist_rendering.webp',
+      blurb: 'Літак повітряного командування та зв’язку з ядерними силами (програма TACAMO) на базі C-130J-30 Super Hercules, що має замінити E-6B Mercury у ВМС США. 25 листопада 2026 року флот уклав з Northrop Grumman контракт на 1,13 млрд дол. на три додаткові дослідні машини для випробувань, тож тестовий парк зросте до шести літаків. Роботи за контрактом мають завершитися до січня 2030 року.',
+      blurb_en: 'A nuclear command, control and communications aircraft (the TACAMO mission) based on the C-130J-30 Super Hercules, intended to replace the US Navy’s E-6B Mercury. On 25 November 2026 the Navy awarded Northrop Grumman a $1.13 billion contract for three more system demonstration test articles, doubling the test fleet to six aircraft. Work under the contract is due to be completed by January 2030.',
+      specs: [['Платформа', 'C-130J-30 Super Hercules'], ['Контракт', '1,13 млрд дол., 3 дослідні літаки'], ['Тестовий парк', '6 літаків']],
+      specs_en: [['Platform', 'C-130J-30 Super Hercules'], ['Contract', '$1.13 billion, 3 test aircraft'], ['Test fleet', '6 aircraft']],
+      links: [['Джерело: Aviation News', 'https://aviationnews.eu/news/2026/11/us-navy-awards-northrop-grumman-1-13-billion-contract-for-three-additional-e-130j-phoenix-ii-aircraft/']] },
+    { id: 'bell-mv75', name: 'MV-75 Cheyenne II', maker: 'Bell (Textron)', country: 'США', type: 'air', stage: 'dev', upd: '2026-11-30', q: 'MV-75',
+      img: 'https://breakingdefense.com/wp-content/uploads/sites/13/2026/04/MV-75-photo-B-e1795550259743.jpg',
+      blurb: 'Конвертоплан для далеких штурмових операцій Армії США за програмою FLRAA, що має замінити частину гелікоптерів UH-60 Black Hawk. У листопаді 2026 року армія визнала, що через перебої з фінансуванням не отримає перший літальний апарат для випробувань до кінця 2026 року, як планувалося; нову дату не названо. На 2027 фінансовий рік армія запросила понад 2 млрд дол.',
+      blurb_en: 'A tiltrotor for long-range assault missions under the US Army’s FLRAA programme, meant to replace some UH-60 Black Hawk helicopters. In November 2026 the Army acknowledged that, because of funding gaps, it will not receive the first test aircraft by the end of 2026 as planned; no new date has been set. The Army has requested more than $2 billion for fiscal 2027.',
+      specs: [['Тип', 'конвертоплан'], ['Запит на 2027 ф. р.', 'понад 2 млрд дол.'], ['Статус', 'поставку першого зразка відкладено']],
+      specs_en: [['Type', 'tiltrotor'], ['FY2027 request', 'over $2 billion'], ['Status', 'first test aircraft delayed']],
+      links: [['Джерело: Breaking Defense', 'https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army/']] },
+    { id: 'ru-yasen-perm', name: 'Атомний підводний човен «Перм» (проєкт 885М «Ясень-М»)', maker: 'Севмаш', country: 'Росія', type: 'naval', stage: 'service', upd: '2026-11-30', q: 'Yasen-M',
+      name_en: 'Perm nuclear submarine (Project 885M Yasen-M)', maker_en: 'Sevmash',
+      img: 'https://defence-industry.eu/wp-content/uploads/2026/11/Russia-raises-naval-flag-aboard-Perm-its-fifth-Yasen-M-submarine-and-a-new-addition-to-the-Pacific-Fleet.jpg',
+      blurb: 'П’ятий багатоцільовий атомний підводний човен модернізованого проєкту 885М «Ясень-М», закладений на «Севмаші» в липні 2016 року. 27 листопада 2026 року на ньому підняли військово-морський прапор, і човен має увійти до складу Тихоокеанського флоту. Будівництво решти човнів серії триває.',
+      blurb_en: 'The fifth multi-purpose nuclear submarine of the upgraded Project 885M Yasen-M class, laid down at Sevmash in July 2016. On 27 November 2026 the naval flag was raised aboard it, and the boat is due to join the Pacific Fleet. Construction of the remaining boats in the series continues.',
+      specs: [['Проєкт', '885М «Ясень-М»'], ['Закладка', 'липень 2016 року'], ['Флот', 'Тихоокеанський']],
+      specs_en: [['Project', '885M Yasen-M'], ['Laid down', 'July 2016'], ['Fleet', 'Pacific Fleet']],
+      links: [['Джерело: Defence Industry Europe', 'https://defence-industry.eu/russia-raises-naval-flag-aboard-perm-its-fifth-yasen-m-submarine-and-a-new-addition-to-the-pacific-fleet/']] },
+    { id: 'rhm-lynx-romania', name: 'Lynx KF41 для Румунії', maker: 'Rheinmetall', country: 'Німеччина та Румунія', type: 'land', stage: 'prod', upd: '2026-11-30', q: 'Lynx',
+      name_en: 'Lynx KF41 for Romania',
+      blurb: 'Гусенична бойова машина піхоти Rheinmetall Lynx, яку Румунія закуповує за програмою ЄС SAFE з частковою локалізацією виробництва в країні. У листопаді 2026 року Румунія замовила ще 66 машин приблизно за 738 млн євро, довівши загальну кількість до 298. Поставки мають тривати з 2028 по 2030 рік; окрім БМП, будуть мінометні, командно-штабні й медичні варіанти.',
+      blurb_en: 'Rheinmetall’s Lynx tracked infantry fighting vehicle, which Romania is buying under the EU SAFE programme with part of the production localised in the country. In November 2026 Romania ordered 66 more vehicles for about €738 million, bringing the total to 298. Deliveries are due from 2028 to 2030; besides IFVs, the order includes mortar, command post and medical variants.',
+      specs: [['Нове замовлення', '66 машин, близько 738 млн євро'], ['Усього для Румунії', '298 машин'], ['Поставки', '2028–2030 роки']],
+      specs_en: [['New order', '66 vehicles, about €738 million'], ['Total for Romania', '298 vehicles'], ['Deliveries', '2028–2030']],
+      links: [['Джерело: Defence Industry Europe', 'https://defence-industry.eu/romania-orders-66-more-lynx-combat-vehicles-from-rheinmetall-under-a-e738-million-deal/']] },
+    { id: 'ua-mac-deadfly450', name: 'MAC Dead Fly 450', maker: 'MAC HUB', country: 'Україна', type: 'unmanned', stage: 'service', upd: '2026-11-30', q: 'Dead Fly',
+      img: 'https://storage.united24media.com/og/d/11/d4de130fcfda0d20fb8ab2fc25f8b11d.jpg',
+      blurb: 'Український дрон-перехоплювач для боротьби з реактивними «Шахедами», який може стартувати вертикально з землі, з-під крила літака або з безекіпажних катерів. У листопаді 2026 року його офіційно кодифікували й допустили до використання Силами оборони; бригади вже застосовують його на кількох ділянках фронту. Дрон інтегровано із системою керування MAC Mission Control.',
+      blurb_en: 'A Ukrainian interceptor drone designed to counter jet-powered Shaheds, able to launch vertically from the ground, from under an aircraft’s wing or from uncrewed surface vessels. In November 2026 it was officially codified and approved for use by Ukraine’s Defence Forces; brigades are already using it on several sectors of the front. It is integrated with the MAC Mission Control system.',
+      specs: [['Швидкість', 'до 450 км/год'], ['Висота', 'до 5000 м'], ['Дальність', '25 км']],
+      specs_en: [['Speed', 'up to 450 km/h'], ['Altitude', 'up to 5,000 m'], ['Range', '25 km']],
+      links: [['Джерело: United24 Media', 'https://united24media.com/defense-tech/ukraine-approves-new-450-kmh-interceptor-drone-to-hunt-down-russian-jet-shaheds-24785']] }
   ];
   // === INNOVATIONS DATA END ===
   // === INNOVATIONS JS START ===
