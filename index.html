@@ -1809,7 +1809,7 @@ return mountHero; })()
   // === INNOVATIONS DATA START ===
   // Інновації в оборонному секторі (світ). stage: dev — розробка, test — випробування, prod — серійне виробництво / замовлено, service — на озброєнні.
   // upd — дата останньої новини про проєкт (для блоку «Нове цього тижня»). Лише публічна інформація, з посиланнями на джерела.
-  var INNOV_AS_OF = { date: '2026-12-03', label: '3 грудня 2026' };
+  var INNOV_AS_OF = { date: '2026-12-04', label: '4 грудня 2026' };
   var INNOVATIONS = [
     { id: 'steelfin', name: 'Steelfin', maker: 'Anduril Industries', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-10-12', q: 'Steelfin',
       img: 'https://www.twz.com/wp-content/uploads/2026/10/Steelfin-anduril.jpg?quality=85',
@@ -4515,7 +4515,44 @@ return mountHero; })()
       blurb_en: 'BAE Systems’ collaborative combat aircraft (CCA) offer, an uncrewed jet designed to fly alongside crewed RAF fighters. On 30 November 2026 minister Luke Pollard called Brontanax “a real option” for the RAF that would create and sustain jobs at Warton if selected. No selection decision or contract has been announced.',
       specs: [['Тип', 'безекіпажний бойовий літак-супутник (CCA)'], ['Замовник (потенційно)', 'Королівські ВПС Великої Британії'], ['Статус', 'пропозиція, рішення не ухвалено (грудень 2026)']],
       specs_en: [['Type', 'collaborative combat aircraft (CCA)'], ['Potential customer', 'Royal Air Force'], ['Status', 'offer, no decision yet (December 2026)']],
-      links: [['Джерело: UK Defence Journal', 'https://ukdefencejournal.org.uk/pollard-says-baes-brontanax-is-a-real-option-for-the-raf/']] }
+      links: [['Джерело: UK Defence Journal', 'https://ukdefencejournal.org.uk/pollard-says-baes-brontanax-is-a-real-option-for-the-raf/']] },
+    { id: 'jassm-ace-gl', name: 'JASSM ACE GL', maker: 'Lockheed Martin', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-12-04', q: 'JASSM',
+      img: 'https://www.armyrecognition.com/images/stories/news/2026/december/Lockheed%20Martin%20unveils%20900%20km%20JASSM%20ACE%20GL%20cruise%20missile%20for%20HIMARS%20FLEX%20launchers%20in%20Europe%20925%20001.jpg',
+      blurb: 'Наземний варіант крилатої ракети JASSM на модульній архітектурі AGM-158 FLEX, який можна запускати з пускових установок HIMARS FLEX, а також із кораблів і літаків. Lockheed Martin представила ракету 3 грудня 2026 року у Вісбадені (Німеччина) й обіцяє вартість до 50% нижчу, ніж у JASSM-ER, та локалізацію виробництва в Європі. Ракета ще не прийнята на озброєння, контрактів не оголошено.',
+      blurb_en: 'A ground-launched version of the JASSM cruise missile built on the modular AGM-158 FLEX architecture, launchable from HIMARS FLEX launchers as well as ships and aircraft. Lockheed Martin unveiled it on 3 December 2026 in Wiesbaden, Germany, promising a cost up to 50% below the JASSM-ER and local production in Europe. The missile has not been fielded and no contract has been announced.',
+      specs: [['Дальність', 'понад 900 км'], ['Бойова частина', '450 кг'], ['Пускова установка', 'HIMARS FLEX, кораблі, літаки']],
+      specs_en: [['Range', 'over 900 km'], ['Warhead', '450 kg'], ['Launcher', 'HIMARS FLEX, ships, aircraft']],
+      links: [['Джерело: Army Recognition', 'https://www.armyrecognition.com/news/army-news/2026/lockheed-martin-unveils-900-km-jassm-ace-gl-cruise-missile-for-himars-flex-launchers-in-europe']] },
+    { id: 'diehl-feanix', name: 'FEANIX', maker: 'Diehl Defence', country: 'Німеччина', type: 'missiles', stage: 'test', upd: '2026-12-04', q: 'FEANIX',
+      img: 'https://militarnyi.com/wp-content/uploads/2026/12/Diehl_Defence_FEANIX_II-1.jpg',
+      blurb: 'Недорога дозвукова крилата ракета (Future Effector — Adaptable, Networked, Intelligent, Xpendable), яку Diehl Defence розробляє власним коштом у тісній співпраці з Міноборони Німеччини та BAAINBw. На початку грудня 2026 року компанія повідомила, що в червні на літаючому стенді NEWT-T перевірили навігацію за знімками місцевості без GPS, пасивне виявлення цілей в інфрачервоному діапазоні та канали обміну даними. Ракету розглядають як основу для цілого сімейства боєприпасів.',
+      blurb_en: 'A low-cost subsonic cruise missile (Future Effector — Adaptable, Networked, Intelligent, Xpendable) that Diehl Defence is developing with its own funds in close cooperation with Germany’s defence ministry and BAAINBw. In early December 2026 the company said that in June it had tested GPS-free terrain-image navigation, passive infrared target detection and data links on the NEWT-T flying testbed. The missile is seen as the basis for a whole family of munitions.',
+      specs: [['Довжина', 'менше 4 м'], ['Стартова маса', 'до 300 кг'], ['Дальність', 'кілька сотень кілометрів']],
+      specs_en: [['Length', 'under 4 m'], ['Launch weight', 'up to 300 kg'], ['Range', 'several hundred kilometres']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/germany-tests-autonomous-navigation-and-target-detection-system-for-new-feanix-missile/']] },
+    { id: 'de-ilum-laser', name: 'Ilum', maker: 'Бундесвер (розробника не розкрито)', country: 'Німеччина', type: 'space', stage: 'dev', upd: '2026-12-04', q: 'anti-satellite laser',
+      maker_en: 'Bundeswehr (developer not disclosed)',
+      img: 'https://militarnyi.com/wp-content/uploads/2026/12/TSentr-sposterezhennya-za-suputnykamy-armiyi-Nimechchyny.jpg',
+      blurb: 'Наземна лазерна система, призначена засліплювати, пошкоджувати або знищувати супутники; частина німецької програми військових космічних спроможностей. Про неї в грудні 2026 року повідомили WDR, NDR і Süddeutsche Zeitung з посиланням на документи Міноборони: на програму планують виділити 6,7 млрд євро, а Бундестаг має схвалити фінансування до кінця грудня. Міноборони підтвердило наявність наступальних і оборонних спроможностей, але технічних деталей не розкриває.',
+      blurb_en: 'A ground-based laser system designed to blind, damage or destroy satellites, part of Germany’s planned military space programme. It was reported in December 2026 by WDR, NDR and Süddeutsche Zeitung, citing defence ministry documents: €6.7 billion is planned for the programme, with Bundestag approval of the funding expected by the end of December. The ministry confirmed both offensive and defensive capabilities but has not disclosed technical details.',
+      specs: [['Тип', 'наземна протисупутникова лазерна зброя'], ['Бюджет програми', '6,7 млрд євро (космічні спроможності загалом)'], ['Мета', 'готовність до дій у космосі до 2029 року']],
+      specs_en: [['Type', 'ground-based anti-satellite laser'], ['Programme budget', '€6.7 billion (military space overall)'], ['Goal', 'space combat readiness by 2029']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/germany-develop-ilum-laser-weapon-destroy-satellites-from-earth/']] },
+    { id: 'cn-yj21es', name: 'YJ-21E/S', maker: 'Китай (розробника не розкрито)', country: 'Китай', type: 'missiles', stage: 'dev', upd: '2026-12-04', q: 'YJ-21',
+      maker_en: 'China (developer not disclosed)',
+      blurb: 'Нова китайська аеробалістична ракета — зменшена похідна серії YJ-21/KD-21, розрахована на тактичні винищувачі. На початку грудня 2026 року напередодні авіасалону в Чжухаї з’явилися зображення ракет (або макетів), які підвішують під винищувач сімейства J-10C. Дальність і ступінь готовності офіційно не розкриті; відомо лише, що вона менша, ніж у YJ-21.',
+      blurb_en: 'A new Chinese air-launched ballistic missile, a scaled-down derivative of the YJ-21/KD-21 series intended for tactical fighters. In early December 2026, ahead of the Zhuhai Airshow, images emerged of missiles (or mock-ups) being loaded onto a J-10C-series fighter. Its range and maturity have not been officially disclosed; it is only known to be shorter-ranged than the YJ-21.',
+      specs: [['Тип', 'аеробалістична ракета'], ['Носій', 'винищувач J-10C (показано)'], ['Статус', 'показ напередодні Airshow China 2026']],
+      specs_en: [['Type', 'air-launched ballistic missile'], ['Carrier', 'J-10C fighter (shown)'], ['Status', 'shown ahead of Airshow China 2026']],
+      links: [['Джерело: The War Zone', 'https://www.twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges']] },
+    { id: 'ua-marta', name: 'Марта', maker: 'Краматорський завод важкого верстатобудування', country: 'Україна', type: 'land', stage: 'test', upd: '2026-12-04', q: 'Marta howitzer',
+      name_en: 'Marta', maker_en: 'Kramatorsk Heavy Machine-Tool Plant',
+      img: 'https://en.defence-ua.com/media/illustration/articles/94a6a9ac39145cdf.jpg',
+      blurb: '155-мм гаубиця з коротшим стволом довжиною 39 калібрів — варіант «Богдани», виробник якої постачає близько 70% української артилерії. Самохідну версію на шасі Mercedes-Benz Zetros, профінансовану Німеччиною, випробовують з березня 2026 року; вона має замінити радянські та західні системи на кшталт 2С3, 2С19 і M109. 2 грудня 2026 року Militarnyi повідомив, що перші «Марти» на лафетах Мста-Б очікуються у військах у січні 2027 року.',
+      blurb_en: 'A 155 mm howitzer with a shorter 39-calibre barrel, a variant of the Bohdana family whose maker supplies about 70% of Ukraine’s artillery. A self-propelled version on a Mercedes-Benz Zetros chassis, funded by Germany, has been in testing since March 2026 and is meant to replace Soviet and Western systems such as the 2S3, 2S19 and M109. On 2 December 2026 Militarnyi reported that the first Marta guns on Msta-B carriages are expected to reach the troops in January 2027.',
+      specs: [['Калібр', '155 мм, ствол 39 калібрів'], ['Шасі', 'Mercedes-Benz Zetros / лафет Мста-Б'], ['Поставки', 'з 2027 року']],
+      specs_en: [['Calibre', '155 mm, 39-calibre barrel'], ['Chassis', 'Mercedes-Benz Zetros / Msta-B carriage'], ['Deliveries', 'from 2027']],
+      links: [['Джерело: Defense Express', 'https://en.defence-ua.com/news/when_will_ukraines_military_receive_domestically_produced_155_mm_marta_self_propelled_howitzer_what_is_its_role_on_the_battlefield-19675.html']] }
   ];
   // === INNOVATIONS DATA END ===
   // === INNOVATIONS JS START ===
