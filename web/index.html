@@ -1838,7 +1838,7 @@ return mountHero; })()
   // === INNOVATIONS DATA START ===
   // Інновації в оборонному секторі (світ). stage: dev — розробка, test — випробування, prod — серійне виробництво / замовлено, service — на озброєнні.
   // upd — дата останньої новини про проєкт (для блоку «Нове цього тижня»). Лише публічна інформація, з посиланнями на джерела.
-  var INNOV_AS_OF = { date: '2026-12-08', label: '8 грудня 2026' };
+  var INNOV_AS_OF = { date: '2026-12-09', label: '9 грудня 2026' };
   var INNOVATIONS = [
     { id: 'steelfin', name: 'Steelfin', maker: 'Anduril Industries', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-10-12', q: 'Steelfin',
       img: 'https://www.twz.com/wp-content/uploads/2026/10/Steelfin-anduril.jpg?quality=85',
@@ -4636,7 +4636,52 @@ return mountHero; })()
       blurb_en: 'A high-power microwave counter-drone weapon whose cone-shaped beam can hit several drones at once, including autonomous drones immune to radio jamming. In early December 2026 a prototype was demonstrated at KOREA C-UAS 2026; outdoor field tests to confirm its range are still planned.',
       specs: [['Ефективна дальність', '100–200 м (оцінка розробника)'], ['Майбутні версії', 'близько 500 м і 3 км'], ['Статус', 'прототип']],
       specs_en: [['Effective range', '100–200 m (developer estimate)'], ['Planned variants', 'about 500 m and 3 km'], ['Status', 'prototype']],
-      links: [['Джерело: Global Defense Corp', 'https://www.globaldefensecorp.com/2026/12/05/south-korean-firm-unveils-microwave-counter-drone-system-against-drone-swarms/']] }
+      links: [['Джерело: Global Defense Corp', 'https://www.globaldefensecorp.com/2026/12/05/south-korean-firm-unveils-microwave-counter-drone-system-against-drone-swarms/']] },
+    { id: 'rhm-iristsls-boxer', name: 'IRIS-T SLS на Boxer', maker: 'Rheinmetall, Diehl Defence та Hensoldt', country: 'Німеччина', type: 'missiles', stage: 'test', upd: '2026-12-09', q: 'IRIS-T SLS',
+      name_en: 'IRIS-T SLS on Boxer', maker_en: 'Rheinmetall, Diehl Defence and Hensoldt',
+      img: 'https://militarnyi.com/wp-content/uploads/2026/12/Rheinmetall-zeigt-erstmals-Flarakpanzer-IRIS-T-SLS-mit-neuem-Turmdesign_Bilder_Lars-Hoffmann-1.jpg',
+      blurb: 'Самохідний зенітний ракетний комплекс ближньої дії на шасі бронетранспортера Boxer з оновленим бойовим модулем, де ракети IRIS-T SLS зберігаються всередині башти. Він має прикривати сухопутні війська Бундесверу разом зі Skyranger 30 і отримав додатковий протидроновий модуль із кулеметом і радаром. У грудні 2026 р. Rheinmetall уперше показала нову конфігурацію; прототип інтегрованої системи NNbS заплановано на 2028 р.',
+      blurb_en: 'A self-propelled short-range air defence system on the Boxer armoured carrier with an upgraded combat module that stores IRIS-T SLS missiles inside the turret. It is meant to cover Bundeswehr ground forces alongside the Skyranger 30 and adds a counter-drone module with a machine gun and radar. In December 2026 Rheinmetall showed the new configuration for the first time; a prototype of the integrated NNbS system is planned for 2028.',
+      specs: [['Ракети', '4 × IRIS-T SLS'], ['Радар', '6 панелей Hensoldt SPEXER 2000 L'], ['Протидроновий модуль', 'RCWS320C-UAS з 7,62-мм кулеметом']],
+      specs_en: [['Missiles', '4 × IRIS-T SLS'], ['Radar', '6 Hensoldt SPEXER 2000 L panels'], ['Counter-drone module', 'RCWS320C-UAS with 7.62 mm machine gun']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/boxer-apc-iris-t-sls-new-air-defense-system/']] },
+    { id: 'ru-s71m', name: 'С-71М', maker: 'Об’єднана авіабудівна корпорація (ОАК)', country: 'Росія', type: 'missiles', stage: 'prod', upd: '2026-12-09', q: 'S-71M',
+      name_en: 'S-71M', maker_en: 'United Aircraft Corporation (UAC)',
+      img: 'https://cms.interestingengineering.com/wp-content/uploads/2026/12/Russia-reveals-S-71M-drone-missile.jpg',
+      blurb: 'Реактивний дрон-ракета повітряного базування, який ОАК називає «платформою доставки бойової частини»: він барражує, шукає цілі за допомогою оптико-електронних сенсорів з автоматичним розпізнаванням і уражає приховані або мобільні об’єкти. Призначений насамперед для винищувача Су-57; за даними української розвідки, вже застосовувався проти України наприкінці 2025 р. У грудні 2026 р. його показали на авіасалоні Airshow China у Чжухаї.',
+      blurb_en: 'A jet-powered air-launched drone-missile that UAC calls a “warhead delivery platform”: it loiters, searches for targets with electro-optical sensors and automatic target recognition, and strikes concealed or mobile targets. It is intended mainly for the Su-57 fighter; according to Ukrainian intelligence, it was already used against Ukraine in late 2025. In December 2026 it was displayed at Airshow China in Zhuhai.',
+      specs: [['Дальність', 'понад 600 км (велика версія)'], ['Бойова частина', 'до 227 кг'], ['Барражування', 'до 90 хв']],
+      specs_en: [['Range', 'over 600 km (large variant)'], ['Warhead', 'up to 227 kg'], ['Loiter time', 'up to 90 min']],
+      links: [['Джерело: Interesting Engineering', 'https://interestingengineering.com/military/russia-s71m-drone-missile-china-zhuhai-airshow']] },
+    { id: 'cn-yunying', name: 'Yunying-200 / Yunying-500', maker: 'AVIC Chengfei Integration', country: 'Китай', type: 'unmanned', stage: 'test', upd: '2026-12-09', q: 'Yunying',
+      img: 'https://www.thedefensenews.com/postimages/China-Unveils-Yunying-200-and-Yunying-500-Expendable-Drones-at-Zhuhai-Airshow.jpg',
+      blurb: 'Сімейство дешевих одноразових реактивних дронів із компактними турбореактивними двигунами, розраховане на масове виробництво. Розробник заявляє про початкову потужність 10 000 дронів на рік із можливим зростанням до 100 000, а повністю автоматизовану лінію вже будують. Дрони вперше показали на авіасалоні Airshow China у Чжухаї в грудні 2026 р.',
+      blurb_en: 'A family of low-cost expendable jet drones with compact turbojet engines, designed for mass production. The developer claims an initial capacity of 10,000 drones a year with potential growth to 100,000, and a fully automated line is under construction. The drones were first shown at Airshow China in Zhuhai in December 2026.',
+      specs: [['Крейсерська швидкість', 'до 0,5 Маха'], ['Двигун', 'компактний турбореактивний'], ['Плановий випуск', '10 000 на рік (до 100 000)']],
+      specs_en: [['Cruise speed', 'up to Mach 0.5'], ['Engine', 'compact turbojet'], ['Planned output', '10,000 a year (up to 100,000)']],
+      links: [['Джерело: The Defense News', 'https://www.thedefensenews.com/China-Unveils-Yunying-200-and-Yunying-500-Expendable-Drones-at-Zhuhai-Airshow/']] },
+    { id: 'uk-project-mako', name: 'Project MAKO', maker: 'Королівський флот Великої Британії та Rovtech', country: 'Велика Британія', type: 'naval', stage: 'service', upd: '2026-12-09', q: 'MAKO',
+      name_en: 'Project MAKO', maker_en: 'Royal Navy and Rovtech',
+      img: 'https://militarnyi.com/wp-content/uploads/2026/12/Three-autonomous-Vahana-work-boats-in-Portland-Harbour-1.webp',
+      blurb: 'Перша безекіпажна протимінна система Королівського флоту: безекіпажні катери Vahana доставляють підводні апарати Valor, які знаходять міну й встановлюють на неї заряд Viper для дистанційного підриву. Проєкт вартістю 5 млн фунтів створили за шість місяців, а восени 2026 р. випробували в гавані Портленда. У грудні 2026 р. флот повідомив, що систему підготовлено до розгортання.',
+      blurb_en: 'The Royal Navy’s first uncrewed mine countermeasure system: Vahana uncrewed workboats deploy Valor underwater vehicles that find a mine and attach a Viper charge for remote detonation. The £5 million project was built in six months and tested in Portland Harbour in autumn 2026. In December 2026 the Navy said the system was ready for deployment.',
+      specs: [['Склад', '2 НПА Valor, 2 катери Vahana'], ['Маса Valor', 'близько 100 кг'], ['Вартість проєкту', '5 млн фунтів']],
+      specs_en: [['Components', '2 Valor ROVs, 2 Vahana workboats'], ['Valor weight', 'about 100 kg'], ['Project cost', '£5 million']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/british-uncrewed-project-mako-countermine/']] },
+    { id: 'rhm-mec80', name: 'MEC 80', maker: 'Rheinmetall', country: 'Німеччина', type: 'naval', stage: 'dev', upd: '2026-12-09', q: 'MEC 80',
+      img: 'https://www.thedefensenews.com/postimages/Rheinmetall-Unveils-MEC-80-Semi-Autonomous-Missile-Ship-With-32-VLS-Cells.jpg',
+      blurb: 'Напівавтономний 80-метровий корабель-арсенал, який має додати ракетну вогневу міць пілотованим кораблям без збільшення екіпажів. Ним керують через бойову систему фрегата GMF 140, і він може діяти за кілька сотень кілометрів попереду корабля управління. Проєкт представили наприкінці листопада 2026 р., початок виробництва очікують у 2027 р.',
+      blurb_en: 'A semi-autonomous 80-metre arsenal ship meant to add missile firepower to crewed warships without enlarging crews. It is controlled through the combat system of the GMF 140 frigate and can operate several hundred kilometres ahead of the command ship. The design was unveiled in late November 2026, with production expected to start in 2027.',
+      specs: [['Довжина', '80 м'], ['ВПУ', '32 комірки'], ['Керування', 'з фрегата GMF 140']],
+      specs_en: [['Length', '80 m'], ['VLS', '32 cells'], ['Control', 'from the GMF 140 frigate']],
+      links: [['Джерело: The Defense News', 'https://www.thedefensenews.com/Rheinmetall-Unveils-MEC-80-Semi-Autonomous-Missile-Ship-With-32-VLS-Cells/']] },
+    { id: 'fr-thundart', name: 'Thundart', maker: 'Safran Electronics & Defense та MBDA', country: 'Франція', type: 'missiles', stage: 'dev', upd: '2026-12-09', q: 'Thundart',
+      img: 'https://militarnyi.com/wp-content/uploads/2026/12/RSZV-Hanwha-MBDA-scaled-1-1024x576.jpg',
+      blurb: 'Французька система високоточного дальнього ураження за програмою FLP-T, що має замінити РСЗВ M270 LRU у французькій армії до 2030 р. Перший демонстраційний пуск відбувся у квітні 2026 р., а у вересні DGA обрала Thundart. У грудні 2026 р. Safran і MBDA підписали з Hanwha Aerospace меморандум про спільний розвиток ринку разом із південнокорейською системою Chunmoo.',
+      blurb_en: 'A French long-range precision strike system under the FLP-T programme, intended to replace the French Army’s M270 LRU rocket launchers by 2030. The first demonstration launch took place in April 2026, and in September the DGA selected Thundart. In December 2026 Safran and MBDA signed a memorandum with Hanwha Aerospace to jointly develop the market together with South Korea’s Chunmoo system.',
+      specs: [['Дальність', 'до 150 км'], ['Швидкість', 'до 5 Маха'], ['Бойова частина', '100 кг, осколково-фугасна']],
+      specs_en: [['Range', 'up to 150 km'], ['Speed', 'up to Mach 5'], ['Warhead', '100 kg high-explosive fragmentation']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/hanwha-safran-and-mbda-jet-systems/']] }
   ];
   // === INNOVATIONS DATA END ===
   // === INNOVATIONS JS START ===
