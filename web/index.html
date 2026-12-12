@@ -1838,7 +1838,7 @@ return mountHero; })()
   // === INNOVATIONS DATA START ===
   // Інновації в оборонному секторі (світ). stage: dev — розробка, test — випробування, prod — серійне виробництво / замовлено, service — на озброєнні.
   // upd — дата останньої новини про проєкт (для блоку «Нове цього тижня»). Лише публічна інформація, з посиланнями на джерела.
-  var INNOV_AS_OF = { date: '2026-12-11', label: '11 грудня 2026' };
+  var INNOV_AS_OF = { date: '2026-12-12', label: '12 грудня 2026' };
   var INNOVATIONS = [
     { id: 'steelfin', name: 'Steelfin', maker: 'Anduril Industries', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-10-12', q: 'Steelfin',
       img: 'https://www.twz.com/wp-content/uploads/2026/10/Steelfin-anduril.jpg?quality=85',
@@ -4750,7 +4750,49 @@ return mountHero; })()
       blurb_en: 'A full-size uncrewed tracked infantry fighting vehicle based on the K21 from Hanwha Aerospace. It has a Korean diesel-hybrid powertrain, can be driven remotely or move autonomously off-road and carries an uncrewed AI-assisted turret. The prototype was shown on 9–10 December 2026 at the Changwon plant during K-DEX 2026 alongside six other new vehicles.',
       specs: [['База', 'K21'], ['Силова установка', 'дизель-гібридна'], ['Керування', 'дистанційне або автономне']],
       specs_en: [['Base', 'K21'], ['Powertrain', 'diesel-hybrid'], ['Control', 'remote or autonomous']],
-      links: [['Джерело: Defence Industry Europe', 'https://defence-industry.eu/hanwha-aerospace-expands-land-systems-line-up-with-seven-new-combat-vehicle-prototypes/']] }
+      links: [['Джерело: Defence Industry Europe', 'https://defence-industry.eu/hanwha-aerospace-expands-land-systems-line-up-with-seven-new-combat-vehicle-prototypes/']] },
+    { id: 'ng-siaw', name: 'SiAW (Stand-In Attack Weapon)', maker: 'Northrop Grumman', country: 'США', type: 'missiles', stage: 'test', upd: '2026-12-12', q: 'SiAW',
+      img: 'https://defence-industry.eu/wp-content/uploads/2026/12/Northrop-Grumman-says-SiAW-missile-designed-to-strike-enemy-launchers-passed-key-flight-test-from-F-16-fighter-01.jpg',
+      blurb: 'Американська авіаційна ракета для знищення важливих і швидкоплинних цілей у зонах потужної ППО — пускових установок крилатих і протикорабельних ракет, засобів РЕБ. Ракету з відкритою архітектурою створюють на основі AARGM-ER з розрахунком на F-35 та інші літаки. У грудні 2026 р. Northrop Grumman повідомила про ключове льотне випробування з F-16, де всі компоненти вперше спрацювали як цілісна зброя.',
+      blurb_en: 'A US air-launched missile designed to destroy high-value, time-sensitive targets inside heavily defended areas, such as cruise and anti-ship missile launchers and jamming systems. The open-architecture weapon builds on AARGM-ER work and is meant for the F-35 and other aircraft. In December 2026 Northrop Grumman reported a key flight test from an F-16 in which all components worked together as a complete weapon for the first time.',
+      specs: [['Тип', 'ракета «повітря–земля»'], ['Носій випробування', 'F-16'], ['Архітектура', 'Weapon Open Systems Architecture']],
+      specs_en: [['Type', 'air-to-ground missile'], ['Test aircraft', 'F-16'], ['Architecture', 'Weapon Open Systems Architecture']],
+      links: [['Джерело: Defence Industry Europe', 'https://defence-industry.eu/northrop-grumman-says-siaw-missile-designed-to-strike-enemy-launchers-passed-key-flight-test-from-f-16-fighter/']] },
+    { id: 'mbda-ncm-mk2', name: 'NCM Mk2 (MdCN Mk2)', maker: 'MBDA', country: 'Франція', type: 'missiles', stage: 'prod', upd: '2026-12-12', q: 'MBDA',
+      img: 'https://defence-industry.eu/wp-content/uploads/2026/12/France-orders-MBDAs-stealthier-NCM-Mk2-cruise-missile-able-to-hit-targets-more-than-1000-km-away.jpg',
+      blurb: 'Глибока модернізація французької морської крилатої ракети NCM для ударів по наземних цілях: менша радіолокаційна помітність, кращий політ на малих висотах і захист супутникової навігації від глушіння. Ракета призначена для фрегатів FREMM і атомних підводних човнів класу Suffren. У грудні 2026 р. DGA уклала з MBDA контракт на розробку й виробництво; перші поставки очікують у 2030 р.',
+      blurb_en: 'A major upgrade of the French NCM naval cruise missile for land-attack missions, with a lower radar signature, better low-altitude flight and anti-jamming protection for satellite navigation. It is intended for FREMM frigates and Suffren-class nuclear submarines. In December 2026 the DGA signed a development and production contract with MBDA; first deliveries are expected in 2030.',
+      specs: [['Дальність', 'понад 1000 км'], ['Носії', 'FREMM, ПЧ класу Suffren'], ['Перші поставки', '2030 р.']],
+      specs_en: [['Range', 'over 1,000 km'], ['Platforms', 'FREMM, Suffren-class submarines'], ['First deliveries', '2030']],
+      links: [['Джерело: Defence Industry Europe', 'https://defence-industry.eu/france-orders-mbdas-stealthier-ncm-mk2-cruise-missile-able-to-hit-targets-more-than-1000-km-away/']] },
+    { id: 'ua-taf-kvazar-d', name: 'Kvazar D', maker: 'TAF Industries', country: 'Україна', type: 'electronic', stage: 'prod', upd: '2026-12-12', q: 'Kvazar',
+      img: 'https://militarnyi.com/wp-content/uploads/2026/12/Kvazar-D-1.jpg',
+      blurb: 'Український спрямований комплекс РЕБ на основі програмно-визначеного радіо, що прикриває заданий сектор від дронів. Він протидіє GNSS, LoRa, каналам Orlan, Zala і DJI, MESH-мережам і нестандартним FPV-частотам та є першим рубежем ешелонованого захисту разом із Kvazar 3M. TAF Industries представила систему в грудні 2026 р.; її вже можна замовити.',
+      blurb_en: 'A Ukrainian directional electronic warfare system built on software-defined radio that protects a designated sector against drones. It counters GNSS, LoRa, Orlan, Zala and DJI links, MESH networks and custom FPV frequencies, and forms the first layer of layered protection together with the Kvazar 3M. TAF Industries presented the system in December 2026, and it is already available to order.',
+      specs: [['Дальність захисту', 'до 30 км'], ['Потужність', '150 Вт'], ['Смуга глушіння', 'до 490 МГц']],
+      specs_en: [['Protection range', 'up to 30 km'], ['Power', '150 W'], ['Jamming bandwidth', 'up to 490 MHz']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/taf-industries-unveils-new-kvazar-d-ew/']] },
+    { id: 'jp-mhi-cs-musv', name: 'Багатоцільовий безекіпажний катер бойового забезпечення', maker: 'Mitsubishi Heavy Industries', country: 'Японія', type: 'naval', stage: 'test', upd: '2026-12-12', q: 'USV',
+      name_en: 'Combat Support Multipurpose USV',
+      img: 'https://www.armyrecognition.com/images/stories/news/2026/december/Japan%20launches%20first%20Combat%20Support%20Multipurpose%20USV%20prototype%20to%20counter%20naval%20crew%20shortage%20925%20001.jpg',
+      blurb: 'Модульний безекіпажний надводний корабель для Морських сил самооборони Японії з чотирма позиціями для контейнерних модулів завдань. Він має пом’якшити нестачу екіпажів у флоті. Перший прототип спустили на воду 9 грудня 2026 р. на верфі Mirai Shipbuilding у Кесеннумі; ATLA планує чотири прототипи і випробування до 2030 р.',
+      blurb_en: 'A modular uncrewed surface vessel for the Japan Maritime Self-Defense Force with four positions for containerised mission modules. It is meant to ease the navy’s crew shortage. The first prototype was launched on 9 December 2026 at the Mirai Shipbuilding yard in Kesennuma; ATLA plans four prototypes and testing through 2030.',
+      specs: [['Довжина', 'близько 43–50 м'], ['Модулі', '4 контейнерні позиції'], ['Прототипи', '4 (до березня 2028 р.)']],
+      specs_en: [['Length', 'about 43–50 m'], ['Modules', '4 container positions'], ['Prototypes', '4 (by March 2028)']],
+      links: [['Джерело: Army Recognition', 'https://www.armyrecognition.com/news/navy-news/2026/japan-launches-first-combat-support-multipurpose-usv-prototype-to-counter-naval-crew-shortage'], ['Джерело: Baird Maritime', 'https://www.bairdmaritime.com/unmanned/unmanned-craft-news-roundup-december-10-us-and-danish-surveillance-drones-chinese-pentamaran-usv-and-more']] },
+    { id: 'leidos-sea-dart', name: 'Sea Dart', maker: 'Leidos', country: 'США', type: 'naval', stage: 'prod', upd: '2026-12-12', q: 'Sea Dart',
+      blurb: 'Модульний автономний підводний апарат з відкритою архітектурою на комерційних компонентах для протимінної боротьби, підготовки театру дій, океанографічних вимірювань і нагляду за підводною інфраструктурою. У грудні 2026 р. Leidos оголосила, що поставить ВМС США понад 40 апаратів за кількома контрактами, зокрема на 22 млн доларів через Defense Logistics Agency. Поставки почнуться у 2027 р.',
+      blurb_en: 'A modular open-architecture autonomous undersea vehicle built from commercial components for mine countermeasures, battlespace preparation, environmental sensing and undersea infrastructure monitoring. In December 2026 Leidos announced it will deliver more than 40 vehicles to the US Navy under several contracts, including a $22 million award through the Defense Logistics Agency. Deliveries begin in 2027.',
+      specs: [['Глибина', 'до 600 м'], ['Швидкість', 'до 12 вузлів'], ['Автономність', 'до 48 год']],
+      specs_en: [['Depth', 'up to 600 m'], ['Speed', 'up to 12 knots'], ['Endurance', 'up to 48 hours']],
+      links: [['Джерело: Yahoo Finance', 'https://finance.yahoo.com/technology/articles/leidos-expand-u-navy-undersea-140000914.html']] },
+    { id: 'cssc-flying-blade', name: 'Flying Blade', maker: 'China State Shipbuilding Corporation (CSSC)', country: 'Китай', type: 'naval', stage: 'dev', upd: '2026-12-12', q: 'CSSC',
+      img: 'https://media.assettype.com/bairdmaritime%2F2026-12-10%2Fzd4fdf15%2FUntitled-November-24-2025-at-09.11.06-2.jpeg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100',
+      blurb: 'Китайський модульний безекіпажний надводний корабель-пентамаран із вуглепластику з центральним і чотирма бічними корпусами та без рубки для екіпажу. Ніші на палубі вміщують контейнерні модулі, наприклад засоби спостереження і протидронове обладнання. CSSC показала повнорозмірний зразок на воді в Чжухаї в грудні 2026 р.; статус постачання не розкрито.',
+      blurb_en: 'A Chinese modular uncrewed surface vessel with a carbon-fibre pentamaran hull — a central hull and four outboard hulls — and no crewed bridge. Recessed deck spaces hold containerised modules such as surveillance sensors and counter-drone equipment. CSSC showed a full-size example afloat in Zhuhai in December 2026; its delivery status has not been disclosed.',
+      specs: [['Довжина', '57 м'], ['Корпус', 'пентамаран, вуглепластик'], ['Корисне навантаження', 'контейнерні модулі']],
+      specs_en: [['Length', '57 m'], ['Hull', 'carbon-fibre pentamaran'], ['Payload', 'containerised modules']],
+      links: [['Джерело: Baird Maritime', 'https://www.bairdmaritime.com/unmanned/unmanned-craft-news-roundup-december-10-us-and-danish-surveillance-drones-chinese-pentamaran-usv-and-more']] }
   ];
   // === INNOVATIONS DATA END ===
   // === INNOVATIONS JS START ===
