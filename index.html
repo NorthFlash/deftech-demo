@@ -1799,7 +1799,7 @@ return mountHero; })()
   // === INNOVATIONS DATA START ===
   // Інновації в оборонному секторі (світ). stage: dev — розробка, test — випробування, prod — серійне виробництво / замовлено, service — на озброєнні.
   // upd — дата останньої новини про проєкт (для блоку «Нове цього тижня»). Лише публічна інформація, з посиланнями на джерела.
-  var INNOV_AS_OF = { date: '2026-12-30', label: '30 грудня 2026' };
+  var INNOV_AS_OF = { date: '2026-12-31', label: '31 грудня 2026' };
   var INNOVATIONS = [
     { id: 'steelfin', name: 'Steelfin', maker: 'Anduril Industries', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-10-12', q: 'Steelfin',
       img: 'https://www.twz.com/wp-content/uploads/2026/10/Steelfin-anduril.jpg?quality=85',
@@ -5310,6 +5310,49 @@ return mountHero; })()
       specs: [['Озброєння', '25-мм автоматична гармата'], ['Керування', 'дистанційне, оптико-електронний приціл'], ['Носій', 'вантажівка']],
       specs_en: [['Armament', '25 mm automatic cannon'], ['Control', 'remote, electro-optical sight'], ['Carrier', 'truck']],
       links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/air-defense-of-zaporizhzhia-reinforced-with-new-25-mm-anti-aircraft-combat-modules/']] },
+    { id: 'baykar-mizrak', name: 'MIZRAK', maker: 'Baykar', country: 'Туреччина', type: 'unmanned', stage: 'test', upd: '2026-12-31', q: 'MIZRAK',
+      img: 'https://cms.interestingengineering.com/wp-content/uploads/2026/12/MIZRAK-attack-drone.jpg',
+      blurb: 'Турецький далекобійний дрон-камікадзе (баражуючий боєприпас) компанії Baykar для високоточних ударів на велику відстань. 30 грудня 2026 року Секретаріат оборонної промисловості Туреччини (SSB) повідомив про перший запуск MIZRAK з наземної напрямної за допомогою ракетного прискорювача MKE — це дає змогу застосовувати дрон без злітної смуги. Як корисне навантаження заявлено дві осколково-фугасні БЧ загальною масою 40 кг або одну 20-кг БЧ із пасивною радіочастотною ГСН.',
+      blurb_en: 'A Turkish long-range one-way attack drone (loitering munition) from Baykar, designed for precision strikes at long distances. On 30 December 2026 Turkey’s Secretariat of Defence Industries (SSB) announced the first rocket-assisted launch of MIZRAK from a ground rail using an MKE booster, allowing the drone to operate without a runway. Payload options include two HE-FRAG warheads totalling 40 kg or a single 20 kg warhead with a passive RF seeker.',
+      specs: [['Дальність', 'понад 1000 км (за даними виробника)'], ['Тривалість польоту', 'понад 7 год'], ['Макс. злітна маса', '200 кг']],
+      specs_en: [['Range', 'over 1,000 km (manufacturer)'], ['Endurance', 'over 7 hours'], ['Max take-off weight', '200 kg']],
+      links: [['Джерело: Interesting Engineering', 'https://interestingengineering.com/military/turkey-attack-drone-rocket-launch-test']] },
+    { id: 'ua-brave1-fpv-aps', name: 'Комплекс активного захисту від FPV-дронів', maker: 'Український розробник (фінансування Brave1)', country: 'Україна', type: 'land', stage: 'service', upd: '2026-12-31', q: 'active protection system',
+      name_en: 'Anti-FPV active protection system', maker_en: 'Ukrainian developer (Brave1-funded)',
+      img: 'https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798624668-595.png',
+      blurb: 'Український комплекс активного захисту техніки, який автоматично виявляє та знищує FPV-дрони, що наближаються до бронетехніки, пікапів або наземних роботизованих комплексів. Поєднує турель, оптичні засоби виявлення та лідари, а відкрита архітектура дозволяє додати радари й акустичні датчики. 30 грудня 2026 року Міноборони повідомило про перші підтверджені перехоплення російських дронів у 92-й окремій штурмовій бригаді; кілька таких систем уже допущено до експлуатації та передано військам.',
+      blurb_en: 'A Ukrainian active protection system that automatically detects and destroys FPV drones approaching armoured vehicles, pickup trucks or unmanned ground vehicles. It combines a turret, optical detection and LiDAR sensors, and its open architecture allows radar and acoustic sensors to be added. On 30 December 2026 Ukraine’s Ministry of Defence reported the first confirmed interceptions of Russian drones in the 92nd Separate Assault Brigade; several such systems have been approved for use and delivered to troops.',
+      specs: [['Датчики', 'оптика та лідар (опційно радар, акустика)'], ['Носії', 'бронетехніка, пікапи, НРК'], ['Перший бойовий результат', '92-га ОШБр, грудень 2026']],
+      specs_en: [['Sensors', 'optics and LiDAR (optional radar, acoustic)'], ['Platforms', 'armoured vehicles, pickups, UGVs'], ['First combat result', '92nd Assault Brigade, December 2026']],
+      links: [['Джерело: Ukrinform', 'https://www.ukrinform.net/rubric-ato/4200338-ukrainian-antidrone-active-protection-system-passes-first-combat-test.html'], ['Джерело: UNITED24 Media', 'https://united24media.com/war-in-ukraine/ukraines-new-active-protection-system-intercepts-russian-drones-in-first-combat-test-25696']] },
+    { id: 'skyfall-shrike-selena', name: 'Shrike SELENA', maker: 'SkyFall', country: 'Україна', type: 'unmanned', stage: 'prod', upd: '2026-12-31', q: 'Shrike SELENA',
+      img: 'https://s.militarnyi.com/ebSrvXD4pe-OhGmV/i/1200x630/p/3/20/68752a2a3a9d26a150e95c434339b203.png',
+      blurb: 'Український розвідувальний дрон компанії SkyFall, який позиціонують як заміну китайським DJI Mavic та Matrice. Має оптичну навігацію OPIR (комп’ютерний зір та інерціальна система) для польотів без GPS, захищений від РЕБ канал L-Link і машинний зір, що розпізнає техніку та особовий склад на відстані до 2 км. Представлений 23 грудня 2026 року; виробник заявляє можливість масштабувати випуск до 50 тис. одиниць на місяць.',
+      blurb_en: 'A Ukrainian reconnaissance drone from SkyFall, positioned as a replacement for Chinese DJI Mavic and Matrice drones. It features OPIR optical navigation (computer vision plus inertial) for GPS-denied flight, the EW-resistant L-Link datalink and machine vision that identifies vehicles and personnel at up to 2 km. Unveiled on 23 December 2026; the maker says output can scale to 50,000 units a month.',
+      specs: [['Радіус дії', 'до 35 км'], ['Тривалість польоту', 'до 90 хв (розвідка)'], ['Корисне навантаження', 'до 3 кг (варіант зі скиданням)']],
+      specs_en: [['Operating radius', 'up to 35 km'], ['Endurance', 'up to 90 min (reconnaissance)'], ['Payload', 'up to 3 kg (drop variant)']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/replacing-dji-mavic-and-matrice-ukraines-skyfall-unveils-shrike-selena-drone-with-optical-navigation-and-ai/'], ['Джерело: NV', 'https://english.nv.ua/nation/skyfall-s-shrike-selena-drone-offers-alternative-to-chinese-front-line-drones-50670499.html']] },
+    { id: 'hyundai-wia-105sph', name: '105-мм легка самохідна гаубиця', maker: 'Hyundai WIA', country: 'Південна Корея', type: 'land', stage: 'prod', upd: '2026-12-31', q: 'Hyundai WIA',
+      name_en: '105 mm lightweight self-propelled howitzer',
+      img: 'https://s.militarnyi.com/GeIknnTsddY0QOT-/i/1200x630/p/5/65/375956942595b2062f90fcd5c59e0655.jpg',
+      blurb: 'Легка колісна САУ Hyundai WIA, що поєднує 105-мм гаубицю з броньованим позашляховиком Kia KLTV 4×4; комплект включає також машину підвезення боєприпасів і командну машину. На виставці K-DEX у грудні 2026 року систему вперше показали як готовий зразок у кольорах ОАЕ — за даними Janes, Емірати її замовили (за іншими даними, близько 20 систем за контрактом 2025 року). Перші поставки очікуються у 2029–2030 роках.',
+      blurb_en: 'A light wheeled self-propelled howitzer from Hyundai WIA that pairs a 105 mm gun with the Kia KLTV 4×4 armoured vehicle; each set also includes an ammunition resupply vehicle and a command vehicle. At K-DEX in December 2026 it was shown for the first time as a finished vehicle in UAE markings; according to Janes the Emirates have ordered it, with other reports citing around 20 systems under a 2025 contract. First deliveries are expected in 2029–2030.',
+      specs: [['Бойова маса', 'близько 7 т'], ['Дальність стрільби', 'до 14,7 км (до 18 км зі снарядами збільшеної дальності)'], ['Скорострільність', 'до 10 пострілів/хв']],
+      specs_en: [['Combat weight', 'about 7 t'], ['Firing range', 'up to 14.7 km (18 km with extended-range rounds)'], ['Rate of fire', 'up to 10 rounds/min']],
+      links: [['Джерело: Militarnyi', 'https://militarnyi.com/en/news/hyundai-unveiled-full-scale-prototype-of-its-105-mm-light-self-propelled-artillery-system-for-the-first-time-it-was-ordered-by-uae/']] },
+    { id: 'ornadyne-o1', name: 'O1', maker: 'Ornadyne', country: 'США', type: 'unmanned', stage: 'test', upd: '2026-12-31', q: 'Ornadyne',
+      img: 'https://thedefensepost.com/wp-content/uploads/2026/12/teaser-us-bird-drone-detection.jpg',
+      blurb: 'Птахоподібний дрон з махальними крилами від американського стартапу Ornadyne. Під час навчань «Game of Drones» 26-3 на базі Едвардс (Каліфорнія) у вересні 2026 року, за даними виробника, протидронові сенсори класифікували O1 як птаха. Подробиці оприлюднено наприкінці 2026 року; результат вказує на можливу сліпу зону сучасних систем виявлення дронів, замовлень поки не оголошено.',
+      blurb_en: 'A bird-like flapping-wing drone from US start-up Ornadyne. During the Game of Drones 26-3 exercise at Edwards Air Force Base, California, in September 2026, counter-drone sensors classified the O1 as a bird, according to the company. Details were published in late 2026; the result points to a possible blind spot in current drone detection systems, and no orders have been announced.',
+      specs: [['Тип', 'дрон з махальними крилами'], ['Випробування', 'Game of Drones 26-3, Едвардс'], ['Результат', 'сенсори розпізнали як птаха']],
+      specs_en: [['Type', 'flapping-wing drone'], ['Trial', 'Game of Drones 26-3, Edwards AFB'], ['Result', 'sensors classified it as a bird']],
+      links: [['Джерело: The Defense Post', 'https://thedefensepost.com/2026/12/26/us-drone-that-flaps-like-a-crow-passes-as-bird-in-detection-test/'], ['Джерело: Task & Purpose', 'https://taskandpurpose.com/news/drone-mimicking-bird-test/']] },
+    { id: 'rafael-iron-dome', name: 'Iron Dome', maker: 'Rafael Advanced Defense Systems', country: 'Ізраїль', type: 'air', stage: 'service', upd: '2026-12-31', q: 'Iron Dome',
+      blurb: 'Ізраїльський зенітний ракетний комплекс малої дальності з перехоплювачем Tamir, найнижчий ешелон багаторівневої ППО Ізраїлю. 31 грудня 2026 року Міноборони Ізраїлю повідомило, що Організація протиракетної оборони та Rafael завершили серію випробувань з урахуванням уроків війни та нових можливостей. Сценарії імітували наявні й майбутні загрози — ракети, крилаті ракети та дрони; конкретні нові технології не названо.',
+      blurb_en: 'Israel’s short-range air defence system with the Tamir interceptor, the lowest tier of the country’s multi-layered air defence. On 31 December 2026 Israel’s Ministry of Defence said its Missile Defense Organization and Rafael had completed a test series incorporating lessons from the war and new capabilities. Scenarios simulated existing and future threats, including rockets, cruise missiles and drones; the specific new technologies were not named.',
+      specs: [['Перехоплювач', 'Tamir'], ['Цілі', 'ракети, крилаті ракети, дрони'], ['Випробування', 'грудень 2026']],
+      specs_en: [['Interceptor', 'Tamir'], ['Targets', 'rockets, cruise missiles, drones'], ['Test', 'December 2026']],
+      links: [['Джерело: The Times of Israel', 'https://www.timesofisrael.com/liveblog_entry/iron-dome-completes-test-incorporating-lessons-from-war-new-capabilities/']] },
   ];
   // === INNOVATIONS DATA END ===
   // === INNOVATIONS JS START ===
