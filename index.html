@@ -1771,7 +1771,7 @@ return mountHero; })()
   // === INNOVATIONS DATA START ===
   // Інновації в оборонному секторі (світ). stage: dev — розробка, test — випробування, prod — серійне виробництво / замовлено, service — на озброєнні.
   // upd — дата останньої новини про проєкт (для блоку «Нове цього тижня»). Лише публічна інформація, з посиланнями на джерела.
-  var INNOV_AS_OF = { date: '2026-12-31', label: '31 грудня 2026' };
+  var INNOV_AS_OF = { date: '2027-01-01', label: '1 січня 2027' };
   var INNOVATIONS = [
     { id: 'steelfin', name: 'Steelfin', maker: 'Anduril Industries', country: 'США', type: 'missiles', stage: 'dev', upd: '2026-10-12', q: 'Steelfin',
       img: 'https://www.twz.com/wp-content/uploads/2026/10/Steelfin-anduril.jpg?quality=85',
@@ -1918,14 +1918,14 @@ return mountHero; })()
       specs: [['Швидкість', 'понад 315 км/год'], ['Вартість', 'близько $2 100 (за даними виробника)']],
       specs_en: [['Speed', 'over 315 km/h'], ['Cost', 'about $2,100 (per manufacturer)']],
       links: [['Джерело: Defense Express', 'https://en.defence-ua.com/news/ukrainian_wild_hornets_workshop_reveals_how_many_russian_drones_downed_by_sting_interceptors_in_five_months-16013.html']] },
-    { id: 'magura', name: 'Морські дрони Magura (V5 / V7)', maker: 'ГУР МО України', country: 'Україна', type: 'naval', stage: 'service', q: 'Magura',
+    { id: 'magura', name: 'Морські дрони Magura (V5 / V7)', maker: 'ГУР МО України', country: 'Україна', type: 'naval', stage: 'service', upd: '2027-01-01', q: 'Magura',
       name_en: 'Magura naval drones (V5 / V7)', maker_en: 'HUR (Defence Intelligence of Ukraine)',
       img: 'https://en.defence-ua.com/media/illustration/articles/e716825fe5ce649d.jpg',
-      blurb: 'Родина безекіпажних катерів. Magura V5 уразили низку кораблів Чорноморського флоту РФ, а V7 несе ракети AIM-9 Sidewinder для морської ППО: у травні 2025 року морський дрон Magura вперше у світі збив винищувач.',
-      blurb_en: 'A family of uncrewed surface vessels. Magura V5 drones have struck a number of Russian Black Sea Fleet ships, while the V7 carries AIM-9 Sidewinder missiles for naval air defence: in May 2025 a Magura naval drone shot down a fighter jet, a world first.',
-      specs: [['Дальність (V7)', '870 км'], ['Корисне навантаження (V7)', 'до 650 кг']],
-      specs_en: [['Range (V7)', '870 km'], ['Payload (V7)', 'up to 650 kg']],
-      links: [['Джерело: Defense Express', 'https://en.defence-ua.com/news/ukrainian_intelligence_unveils_magura_v7_sea_drone_with_air_defense_capabilities-14522.html']] },
+      blurb: 'Родина безекіпажних катерів. Magura V5 уразили низку кораблів Чорноморського флоту РФ, а V7 несе ракети AIM-9 Sidewinder для морської ППО: у травні 2025 року морський дрон Magura вперше у світі збив винищувач. Наприкінці грудня 2026 року Міноборони Литви оголосило про намір замовити першу тестову партію з 10 Magura різних конфігурацій.',
+      blurb_en: 'A family of uncrewed surface vessels. Magura V5 drones have struck a number of Russian Black Sea Fleet ships, while the V7 carries AIM-9 Sidewinder missiles for naval air defence: in May 2025 a Magura naval drone shot down a fighter jet, a world first. In late December 2026 Lithuania’s Ministry of Defence announced plans to order an initial test batch of 10 Magura drones in various configurations.',
+      specs: [['Дальність (V7)', '870 км'], ['Корисне навантаження (V7)', 'до 650 кг'], ['Литва (план)', '10 одиниць, тестова партія']],
+      specs_en: [['Range (V7)', '870 km'], ['Payload (V7)', 'up to 650 kg'], ['Lithuania (planned)', '10 units, test batch']],
+      links: [['Джерело: Defense Express', 'https://en.defence-ua.com/news/ukrainian_intelligence_unveils_magura_v7_sea_drone_with_air_defense_capabilities-14522.html'], ['Джерело: Defense Express', 'https://en.defence-ua.com/news/ukrainian_magura_usvs_could_soon_operate_in_the_baltic_sea_as_lithuania_eyes_purchase_which_russian_targets_would_be_within_reach-20938.html']] },
     { id: 'protector', name: 'НРК Protector', maker: 'Українська бронетехніка', country: 'Україна', type: 'land', stage: 'service', upd: '2026-12-30', q: 'Protector',
       name_en: 'Protector UGV', maker_en: 'Ukrainian Armor',
       img: 'https://en.defence-ua.com/media/illustration/articles/042693936ba8ba4b.jpg',
@@ -5325,6 +5325,29 @@ return mountHero; })()
       specs: [['Перехоплювач', 'Tamir'], ['Цілі', 'ракети, крилаті ракети, дрони'], ['Випробування', 'грудень 2026']],
       specs_en: [['Interceptor', 'Tamir'], ['Targets', 'rockets, cruise missiles, drones'], ['Test', 'December 2026']],
       links: [['Джерело: The Times of Israel', 'https://www.timesofisrael.com/liveblog_entry/iron-dome-completes-test-incorporating-lessons-from-war-new-capabilities/']] },
+    { id: 'dnd-skorpion2', name: 'Skorpion 2', maker: 'Dynamit Nobel Defence (Rafael)', country: 'Німеччина', type: 'land', stage: 'prod', upd: '2027-01-01', q: 'Skorpion',
+      img: 'https://en.defence-ua.com/media/illustration/articles/ca46b34a9bfb4410.jpg',
+      blurb: 'Модульна система дистанційного мінування, яку можна встановлювати на різні платформи, зокрема на безекіпажні наземні машини Type-X та MV-8 Komodo. Вона швидко створює протитанкові мінні загородження з мін AT2+ із функцією самоліквідації. Наприкінці грудня 2026 року Бундесвер замовив системи Skorpion 2.',
+      blurb_en: 'A modular remote mine-laying system that can be mounted on various platforms, including the Type-X and MV-8 Komodo uncrewed ground vehicles. It rapidly lays anti-tank minefields with self-destructing AT2+ mines. In late December 2026 the Bundeswehr ordered Skorpion 2 systems.',
+      specs: [['Боєкомплект', 'до 400 мін AT2+'], ['Час встановлення поля', 'до 10 хв, до 2 км'], ['Перезаряджання', '2 хв']],
+      specs_en: [['Load', 'up to 400 AT2+ mines'], ['Minefield laying time', 'up to 10 min, up to 2 km'], ['Reload', '2 min']],
+      links: [['Джерело: Defense Express', 'https://en.defence-ua.com/news/germany_orders_skorpion_2_mining_systems_that_lay_400_anti_tank_mines_in_10_minutes_and_fit_unmanned_ground_vehicles-20921.html']] },
+    { id: 'ru-yak130m', name: 'Як-130М', maker: 'Іркутський авіазавод (ОАК)', country: 'Росія', type: 'air', stage: 'test', upd: '2027-01-01', q: 'Yak-130M',
+      name_en: 'Yak-130M', maker_en: 'Irkutsk Aviation Plant (UAC)',
+      img: 'https://en.defence-ua.com/media/illustration/articles/58b6b34d54069d50.jpg',
+      blurb: 'Модернізований навчально-бойовий літак Як-130 із бортовою РЛС і підвісним оптико-електронним контейнером для самостійного пошуку повітряних і наземних цілей. Наприкінці грудня 2026 року два прототипи перегнали до ЛДІ імені Громова в Жуковському для подальших льотних випробувань; перші серійні літаки очікуються у 2028 році.',
+      blurb_en: 'An upgraded Yak-130 combat trainer with an onboard radar and a podded electro-optical station for independent search of air and ground targets. In late December 2026 two prototypes were moved to the Gromov Flight Research Institute in Zhukovsky for further flight tests; the first production aircraft are expected in 2028.',
+      specs: [['РЛС', 'БРЛС-130Р'], ['Оптико-електронна станція', 'СОЛТ-130К (контейнер)'], ['Перші літаки', '2028 рік (план)']],
+      specs_en: [['Radar', 'BRLS-130R'], ['Electro-optical station', 'SOLT-130K (pod)'], ['First aircraft', '2028 (planned)']],
+      links: [['Джерело: Defense Express', 'https://en.defence-ua.com/analysis/russia_sends_two_yak_130m_prototypes_to_new_tests_of_radar_and_targeting_pod_but_expects_first_aircraft_only_in_2028-20923.html']] },
+    { id: 'ru-su57d', name: 'Су-57Д', maker: 'ОАК (Ростех)', country: 'Росія', type: 'air', stage: 'dev', upd: '2027-01-01', q: 'Su-57D',
+      name_en: 'Su-57D', maker_en: 'UAC (Rostec)',
+      img: 'https://en.defence-ua.com/media/illustration/articles/c5a6b34d7b27c676.jpg',
+      blurb: 'Двомісна версія винищувача Су-57, де з місця другого члена екіпажу планують керувати ударними безпілотниками, зокрема С-70 «Охотник»; літак може слугувати і для навчання пілотів. Фізичний прототип показали у травні 2026 року, а наприкінці грудня 2026 року в Ростеху заявили про підготовку до випробувань без конкретних строків.',
+      blurb_en: 'A two-seat version of the Su-57 fighter in which the second crew member is meant to control strike drones such as the S-70 Okhotnik; it can also serve for pilot training. A physical prototype was shown in May 2026, and in late December 2026 Rostec said test preparations were under way, without giving a timeline.',
+      specs: [['Екіпаж', '2 особи'], ['Пов’язані БПЛА', 'С-70 «Охотник», «Оріон»'], ['Прототип', 'показано у травні 2026']],
+      specs_en: [['Crew', '2'], ['Associated UAVs', 'S-70 Okhotnik, Orion'], ['Prototype', 'shown in May 2026']],
+      links: [['Джерело: Defense Express', 'https://en.defence-ua.com/news/two_seat_su_57d_fighter_set_to_control_drones_russia_prepares_to_begin_testing-20926.html']] },
   ];
   // === INNOVATIONS DATA END ===
   // === INNOVATIONS JS START ===
